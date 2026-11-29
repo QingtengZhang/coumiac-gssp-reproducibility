@@ -1,0 +1,3 @@
+# Code Availability
+
+> The custom code for UAV photograph inventory and metadata checks, acquisition statistics, horizontal mesh coverage and cropping estimates, and OSGB geometry and texture statistics is available in the Coumiac GSSP reproducibility repository, [version 1.0.0](https://github.com/QingtengZhang/coumiac-gssp-reproducibility/releases/tag/v1.0.0). The release includes Python scripts, the Node.js code used for OSGB parsing, the C source for the footprint calculation, dependency information, and instructions for reproducing the reported results from the source photographs, workbooks and exported models. Photogrammetric reconstruction was performed in ContextCapture as described in Methods.

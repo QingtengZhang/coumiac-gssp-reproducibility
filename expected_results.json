@@ -1,0 +1,246 @@
+{
+  "photos": {
+    "site": {
+      "photo_count": 3627,
+      "recorded_bounds": {
+        "gps_altitude_m": [
+          115.911,
+          248.941
+        ],
+        "GimbalPitchDegree": [
+          -90.0,
+          0.3
+        ],
+        "GimbalYawDegree": [
+          -178.0,
+          135.3
+        ]
+      },
+      "camera_position_extent_m": {
+        "east_west": 284.28099911200115,
+        "north_south": 320.43323161732405
+      },
+      "valid_consecutive_pairs": 3608,
+      "horizontal_speed_m_s": {
+        "p25": 0.739445859217358,
+        "median": 1.900074336891044,
+        "p75": 2.840373862841077
+      },
+      "interval_counts": {
+        "4.0": 1648,
+        "8.0": 4,
+        "5.0": 11,
+        "3.0": 10,
+        "2.0": 1935
+      },
+      "sequence_image_counts": [
+        91,
+        1,
+        273,
+        313,
+        312,
+        309,
+        119,
+        267,
+        551,
+        579,
+        589,
+        223
+      ],
+      "workbook_audit": {
+        "workbooks": 4,
+        "rows": 3627,
+        "matched": 3627,
+        "discrepancies": 0,
+        "minute_timestamp_mismatches": 0
+      }
+    },
+    "close": {
+      "photo_count": 1341,
+      "recorded_bounds": {
+        "gps_altitude_m": [
+          160.001,
+          187.386
+        ],
+        "GimbalPitchDegree": [
+          -90.0,
+          -11.9
+        ],
+        "GimbalYawDegree": [
+          -172.9,
+          175.5
+        ]
+      },
+      "camera_position_extent_m": {
+        "east_west": 36.452649762504734,
+        "north_south": 20.869450490921736
+      },
+      "valid_consecutive_pairs": 1337,
+      "horizontal_speed_m_s": {
+        "p25": 0.22740364632916316,
+        "median": 0.37262329225484603,
+        "p75": 0.522455969719585
+      },
+      "interval_counts": {
+        "2.0": 1302,
+        "4.0": 35
+      },
+      "sequence_image_counts": [
+        575,
+        552,
+        1,
+        213
+      ],
+      "workbook_audit": {
+        "workbooks": 3,
+        "rows": 1341,
+        "matched": 1341,
+        "discrepancies": 0,
+        "minute_timestamp_mismatches": 0
+      }
+    }
+  },
+  "models": {
+    "site": {
+      "mesh_counts": {
+        "meshes": 13864,
+        "vertices": 46178925,
+        "triangles": 67731989
+      },
+      "plan_view_extent_m": [
+        286.62115478515625,
+        309.1967468261719
+      ],
+      "horizontal_coverage_m2": {
+        "0.02": 80785.52,
+        "0.01": 80786.6394
+      },
+      "export_package": {
+        "file_count": 32645,
+        "bytes": 6020356650
+      },
+      "osgb_file_count": 32644,
+      "texture_maps_finest_lod": 13841,
+      "texture_dimensions_finest_lod_counts": {
+        "1024x512": 4972,
+        "512x512": 4861,
+        "512x1024": 176,
+        "256x512": 163,
+        "1024x1024": 1115,
+        "512x256": 1458,
+        "256x256": 632,
+        "256x128": 181,
+        "128x64": 38,
+        "16x8": 3,
+        "64x128": 8,
+        "128x256": 34,
+        "32x32": 13,
+        "64x64": 17,
+        "16x4": 1,
+        "64x32": 5,
+        "128x128": 110,
+        "64x256": 3,
+        "128x512": 9,
+        "32x64": 6,
+        "256x1024": 7,
+        "128x32": 2,
+        "512x128": 4,
+        "1024x256": 2,
+        "8x16": 1,
+        "32x512": 2,
+        "8x8": 2,
+        "16x16": 3,
+        "32x16": 3,
+        "256x64": 1,
+        "32x128": 1,
+        "2048x1024": 6,
+        "64x512": 1,
+        "32x256": 1
+      }
+    },
+    "full": {
+      "mesh_counts": {
+        "meshes": 14871,
+        "vertices": 84655511,
+        "triangles": 114967439
+      },
+      "plan_view_extent_m": [
+        245.7299976348877,
+        225.20999908447266
+      ],
+      "horizontal_coverage_m2": {
+        "0.02": 18912.0344,
+        "0.01": 18902.1058
+      },
+      "export_package": {
+        "file_count": 34838,
+        "bytes": 6627427059
+      }
+    },
+    "cropped": {
+      "mesh_counts": {
+        "meshes": 12772,
+        "vertices": 83063363,
+        "triangles": 113343624
+      },
+      "plan_view_extent_m": [
+        69.65480995178223,
+        72.12992477416992
+      ],
+      "horizontal_coverage_m2": {
+        "0.02": 2319.2104,
+        "0.01": 2318.4834
+      },
+      "export_package": {
+        "file_count": 28861,
+        "bytes": 12714131053
+      },
+      "osgb_file_count": 28860,
+      "texture_maps_finest_lod": 12772,
+      "texture_dimensions_finest_lod_counts": {
+        "1024x512": 4445,
+        "512x512": 2408,
+        "512x256": 1082,
+        "256x128": 242,
+        "256x256": 477,
+        "256x512": 19,
+        "1024x256": 1,
+        "1024x1024": 2968,
+        "2048x1024": 730,
+        "512x1024": 77,
+        "128x128": 107,
+        "64x64": 29,
+        "128x256": 10,
+        "128x64": 60,
+        "2048x2048": 58,
+        "64x32": 14,
+        "256x1024": 1,
+        "32x128": 1,
+        "64x128": 6,
+        "16x16": 4,
+        "128x512": 1,
+        "32x64": 3,
+        "16x32": 2,
+        "16x8": 2,
+        "32x16": 6,
+        "8x16": 1,
+        "32x32": 13,
+        "4096x2048": 2,
+        "128x32": 2,
+        "8x8": 1
+      }
+    },
+    "crop": {
+      "0.01": {
+        "retained_percent": 12.265741312272201,
+        "removed_percent": 87.73425868772779,
+        "removed_m2": 16583.6224
+      },
+      "0.02": {
+        "retained_percent": 12.263146052653118,
+        "removed_percent": 87.73685394734689,
+        "removed_m2": 16592.824
+      }
+    }
+  }
+}
