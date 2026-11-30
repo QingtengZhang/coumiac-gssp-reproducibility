@@ -17,6 +17,10 @@ XMP_FIELDS = (
     "RelativeAltitude", "AbsoluteAltitude",
 )
 XMP_PATTERNS = {key: re.compile(rb'drone-dji:' + key.encode() + rb'="([^"]+)"') for key in XMP_FIELDS}
+WORKBOOK_HEADERS = (
+    ("纬度", "经度", "高度", "名称"),
+    ("Latitude", "Longitude", "GPS altitude", "Photo filename"),
+)
 
 
 def files_with_suffix(root, suffixes):
@@ -104,8 +108,8 @@ def audit_workbooks(root, paths, records, output):
             for sheet in workbook:
                 entries = iter(sheet.values)
                 header = next(entries, ())
-                if header[50:54] != ("纬度", "经度", "高度", "名称"):
-                    raise ValueError(f"Unexpected workbook layout in {path.name}:{sheet.title}")
+                if header[50:54] not in WORKBOOK_HEADERS:
+                    raise ValueError(f"Unexpected headers in columns AY–BB of {path.name}:{sheet.title}")
                 for number, row in enumerate(entries, 2):
                     if not any(value is not None for value in row):
                         continue

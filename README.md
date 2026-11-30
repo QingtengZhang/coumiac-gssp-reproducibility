@@ -25,7 +25,7 @@ The setup script downloads the pinned `osg-serializer-js` 0.0.1 archive, verifie
 | Full close-range mesh | Complete 3MX export (`No.1`), including its `.3mx` scene descriptor, `.3mxb` hierarchy and textures. Pass the export folder or its `Scene` folder. |
 | Cropped close-range mesh | Complete OSGB export (`No.1-osgb`), including `metadata.xml` and nested tiles. |
 
-The workbook parser uses the source schema. Columns H, AY, AZ, BA and BB contain capture time, latitude, longitude, altitude and filename. Each workbook sits next to the photographs it describes. The scripts read source files in place. Supply the imagery, workbooks and model exports separately from the data archive or the authors' review copy.
+The workbook parser accepts both the English-language data archive workbooks and the original Chinese-language workbooks. Columns H, AY, AZ, BA and BB contain capture time, latitude, longitude, GPS altitude and photograph filename, respectively. Each workbook sits next to the photographs it describes. The scripts read source files in place. Supply the imagery, workbooks and model exports from the data archive or the authors' review copy.
 
 ## Run
 
