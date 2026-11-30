@@ -46,7 +46,9 @@ python plot_footprints.py "results/models" "results/full_vs_cropped.png"
 
 ## Methods and scope
 
-The photo workflow checks UAV image metadata against the acquisition workbooks and reproduces the reported survey statistics. The model workflow uses exports from ContextCapture to calculate horizontal mesh footprint areas, the percentage of the close-range footprint retained after cropping, and OSGB geometry and texture statistics.
+- **Photo metadata and survey statistics.** The workflow reads EXIF and DJI XMP metadata, matches workbook rows to photographs by batch and filename, and checks capture times, coordinates and GPS altitudes. Camera-position spans, capture intervals and horizontal speeds are derived from the recorded positions and timestamps.
+- **Model coverage and cropping.** The workflow projects triangles from the finest available meshes in the ContextCapture exports onto the horizontal plane. It estimates the footprint on 1 cm and 2 cm grids, counting overlaps once. Crop retention is the cropped footprint area divided by the full close-range footprint area.
+- **OSGB geometry and textures.** At the finest available level of detail, the workflow counts stored vertices and triangles and reports the number and dimensions of embedded JPEG textures. Vertex counts include entries repeated at tile or texture seams.
 
 `expected_results.json` contains the expected numerical results for the study inputs. Run `verify_results.py` to compare newly generated results with these values.
 
