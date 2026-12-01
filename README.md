@@ -35,7 +35,7 @@ python run.py models --site "data/site-osgb" --full "data/full-3mx" --cropped "d
 python verify_results.py --photos "results/photos" --models "results/models"
 ```
 
-The photograph workflow produces a relative-path image inventory, per-pair time and horizontal displacement calculations, a workbook mismatch report and a summary for each survey. The model workflow produces OSGB tile audits, embedded JPEG size distributions, Table 4 data, model footprints, coverage areas, crop statistics and a crop-containment check. Place the output directories outside the input trees. JSON and CSV are UTF-8.
+The photograph workflow produces a relative-path image inventory, per-pair time and horizontal displacement calculations, a workbook mismatch report and a summary for each survey. The model workflow writes OSGB mesh and texture statistics to `model_statistics.csv`. It also produces OSGB tile audits, embedded JPEG size distributions, model footprints, coverage areas, crop statistics and a crop-containment check. Place the output directories outside the input trees. JSON and CSV are UTF-8.
 
 Optionally reproduce the footprint comparison plot:
 

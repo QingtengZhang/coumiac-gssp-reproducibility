@@ -1,4 +1,4 @@
-"""Export Table 4 numbers and verify that the crop footprint is contained."""
+"""Export OSGB mesh and texture statistics and check crop footprint containment."""
 import argparse
 import json
 from pathlib import Path
@@ -47,7 +47,7 @@ def run(directory):
         for key, count in sorted(dims.items()):
             width, height = map(int, key.split("x"))
             dimensions.append({"model": name, "width_px": width, "height_px": height, "texture_maps": count})
-    write_csv(directory / "table4_model_statistics.csv", list(rows[0]), rows)
+    write_csv(directory / "model_statistics.csv", list(rows[0]), rows)
     write_csv(directory / "texture_size_distribution.csv", list(dimensions[0]), dimensions)
     write_json(directory / "crop_containment.json",
                {str(grid): crop_containment(directory, grid) for grid in (10, 20)})
