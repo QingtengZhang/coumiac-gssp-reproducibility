@@ -21,6 +21,9 @@ def main():
     args = parser.parse_args()
     if args.command == "photos":
         import photos as workflow
+        for source in (args.site, args.close):
+            if args.output.resolve().is_relative_to(source.resolve()):
+                parser.error("Place the output directory outside the source photographs")
         for label, root in (("site", args.site), ("close", args.close)):
             summary = workflow.run(root, args.output / label, args.skip_workbooks)
             print(f"{label}: {summary['photo_count']:,} images")

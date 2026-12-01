@@ -46,10 +46,10 @@ python plot_footprints.py "results/models" "results/full_vs_cropped.png"
 
 ## Methods and scope
 
-- **Photo metadata and survey statistics.** The workflow reads EXIF and DJI XMP metadata, matches workbook rows to photographs by batch and filename, and checks capture times, coordinates and GPS altitudes. Camera-position spans, capture intervals and horizontal speeds are derived from the recorded positions and timestamps.
-- **Model coverage and cropping.** The workflow projects triangles from the finest available meshes in the ContextCapture exports onto the horizontal plane. It estimates the footprint on 1 cm and 2 cm grids, counting overlaps once. Crop retention is the cropped footprint area divided by the full close-range footprint area.
+- **Photo metadata and survey statistics.** The workflow matches workbook rows to photographs by batch and filename, then compares capture times to the minute, coordinates and GPS altitudes. The east–west and north–south spans describe camera positions in UTM zone 31N. Sampling intervals and horizontal speeds use consecutive photographs taken up to 10 seconds apart with the same DJI absolute-minus-relative altitude offset rounded to 0.1 m. Speeds are horizontal displacements divided by elapsed time.
+- **Model coverage and cropping.** The workflow projects triangles from the finest available meshes in the ContextCapture exports onto the horizontal plane. It estimates footprint area by counting covered cell centres on 1 cm and 2 cm grids, counting each cell once. Crop retention is the cropped footprint area divided by the full close-range footprint area on the same grid. The containment check measures how much of the cropped footprint lies outside the full footprint at each resolution.
 - **OSGB geometry and textures.** At the finest available level of detail, the workflow counts stored vertices and triangles and reports the number and dimensions of embedded JPEG textures. Vertex counts include entries repeated at tile or texture seams.
 
 `expected_results.json` contains the expected numerical results for the study inputs. Run `verify_results.py` to compare newly generated results with these values.
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the third-party code and [CODE_AVAILABILITY.md](CODE_AVAILABILITY.md) for the manuscript statement. The authors should set the project-level reuse licence and add the author list and persistent repository identifier when depositing this release. Third-party components retain their upstream terms.
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party components and their licences, and [CODE_AVAILABILITY.md](CODE_AVAILABILITY.md) for the manuscript statement.

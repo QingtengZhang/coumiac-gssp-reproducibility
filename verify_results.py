@@ -42,7 +42,13 @@ def main():
         print("Both photo groups match the reference outputs")
     if args.models:
         compare(read(args.models / "model_summary.json"), expected["models"], "models")
-        compare(read(args.models / "crop_containment.json"), {"10": {"crop_outside_full_m2": 0.0}}, "crop")
+        containment = read(args.models / "crop_containment.json")
+        for width_mm in (10, 20):
+            step = str(width_mm / 1000)
+            compare(containment, {str(width_mm): {
+                "overlap_m2": expected["models"]["cropped"]["horizontal_coverage_m2"][step],
+                "crop_outside_full_m2": 0.0,
+            }}, "crop")
         print("All three model footprints and OSGB counts match the reference outputs")
 
 

@@ -1,4 +1,4 @@
-// Read-only geometry audit. Derived parser is vendored with provenance retained.
+// Read-only geometry audit using the pinned OSG reader installed by setup_osgb.py.
 // LOD/PagedLOD layouts checked against official OpenSceneGraph serializers.
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const B=path.join(process.env.FF_OSG_DEPENDENCY || path.join(__dirname,'.dependencies/osg-serializer-js'),'Source');
